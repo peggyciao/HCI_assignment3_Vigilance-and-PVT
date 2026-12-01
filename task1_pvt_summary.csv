@@ -1,0 +1,19 @@
+﻿Metric,Value,Unit
+Total trials,62,trials
+Valid RT trials,62,trials
+Normal trials,56,trials
+Error trials,6,trials
+False starts,0,trials
+Lapses,6,trials
+Normal response rate,90.3225806451613,%
+Lapse rate,9.67741935483871,%
+Mean RT,301.35483870967744,ms
+Median RT,250.5,ms
+Minimum RT,208,ms
+Maximum RT,1190,ms
+1/RT,3.753994204376338,s^-1
+1/RT500,4.002050752205296,s^-1
+1/RT Variability,1.48213465125975,s^-1
+False RT,0.0,%
+Fastest 10%,4.6228847831958335,s^-1
+Slowest 10%,1.6635495343724953,s^-1
