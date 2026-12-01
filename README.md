@@ -1,8 +1,6 @@
 # HCI_assignment3_Vigilance-and-PVT_115034575
 In this project, I design a interactive experiment to measure sustained attention and alertness.
 
-# HCI Assignment 3 – Vigilance and PVT
-
 ## Project Overview
 
 In this project, I designed an interactive driving simulation to measure sustained attention and alertness based on the Psychomotor Vigilance Test (PVT). I also incorporated Fitts’s Law to explore how brake pedal size and movement distance affect interaction performance.
