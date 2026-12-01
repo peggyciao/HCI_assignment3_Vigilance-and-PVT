@@ -5,6 +5,14 @@ In this project, I design a interactive experiment to measure sustained attentio
 
 In this project, I designed an interactive driving simulation to measure sustained attention and alertness based on the Psychomotor Vigilance Test (PVT). I also incorporated Fitts’s Law to explore how brake pedal size and movement distance affect interaction performance.
 
+## Quick Access
+
+- [Play Brake Alert – Interactive Web Demo](https://peggyciao.github.io/HCI_assignment3_Vigilance-and-PVT_115034575/Brake_Alert_V3.html)
+- [Assignment Report (PDF)](./HCI_張_巧佩_Assignment3.pdf)
+- [Demo Video (YouTube)](https://youtu.be/4Wc_oPiDG28)
+
+The interactive experiment runs directly in your browser. No installation or download is required. For the best experience, please use Google Chrome on a desktop or laptop.
+
 ## Task 1 – Baseline PVT Experiment
 
 A three-minute PVT experiment was conducted using PsyToolkit. The raw data were analyzed using Python to calculate the seven standard PVT metrics.
